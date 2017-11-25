@@ -1,3 +1,5 @@
 # For contributers
+Clone the git to your Arduino Libraries folder:
 
-# For users
+`C:\Users\<Yourname>\Documents\Arduino\libraries`
+# For users 
