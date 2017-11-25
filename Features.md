@@ -1,5 +1,7 @@
 # Features
 
+### Based on Arduino MKR1000
+
 ## Input: 
 - 1 Analog Joystick,
 - 4 Buttons
