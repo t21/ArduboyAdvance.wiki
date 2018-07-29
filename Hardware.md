@@ -6,10 +6,10 @@
 | ------------ | ----------- | ----- |
 | PA00 | - | 32kHz xtal |
 | PA01 | - | 32kHz xtal |
-| PA02 | A0 / DAC0 |  |
+| PA02 | A0 / DAC0 | JoyX |
 | PA03 | AREF  | +3V3 |
 | PA04 | A4 |  |
-| PA05 | A1 / DAC1 |  |
+| PA05 | A1 / DAC1 | JoyY |
 | PA06 | A5 |  Display D/C |
 | PA07 | - | +3V3 |
 | PA08 | - | QSPI_DATA[0] |
@@ -49,10 +49,10 @@
 | PB13 | (CAN1_RX) | NC |
 | PB14 | (CAN1_TX) | NC |
 | PB15 | (CAN1_RX) | NC |
-| PB16 | TX / D1 | |
-| PB17 | RX / D0 | |
-| PB22 | MISO | |
-| PB23 | MOSI | |
+| PB16 | TX / D1 | Button A |
+| PB17 | RX / D0 | Button B |
+| PB22 | MISO | Button X |
+| PB23 | MOSI | Button Y |
 | PB15 | NC | NC |
 | PB15 | NC | NC |
 
