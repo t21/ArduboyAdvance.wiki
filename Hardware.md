@@ -10,15 +10,15 @@
 | PA03 | AREF  | +3V3 |
 | PA04 | A4 |  |
 | PA05 | A1 / DAC1 |  |
-| PA06 | A5 |  |
+| PA06 | A5 |  Display D/C |
 | PA07 | - | +3V3 |
 | PA08 | - | QSPI_DATA[0] |
 | PA09 | - | QSPI_DATA[1] |
 | PA10 | - | QSPI_DATA[2] |
 | PA11 | - | QSPI_DATA[3] |
-| PA12 | SDA / PCCDEN1 |  |
-| PA13 | SCL / PCCDEN2 |  |
-| PA14 | D4 / PCCLK |  |
+| PA12 | SDA / PCCDEN1 | Display CS |
+| PA13 | SCL / PCCDEN2 | Display RD |
+| PA14 | D4 / PCCLK | Display WR |
 | PA15 | - | NC |
 | PA16 | D5 / PCCD0 | Display D0 |
 | PA17 | SCK / PCCD1 | Display D1 |
@@ -55,3 +55,52 @@
 | PB23 | MOSI | |
 | PB15 | NC | NC |
 | PB15 | NC | NC |
+
+# Display
+
+The display is a 2.8" TFT LCD with touchscreen (two variants exists, resistive and capacitive).
+
+## Pin list
+
+| Display pin | Usage | Connect to Arduino pin |
+| ----------- | ----- | ---------------------- |
+| Card detect | SD card detect | - |
+| Card CS | SD card cap select | - |
+| IM0 | Interface configuration pin 0 | - |
+| IM1 | Interface configuration pin 1 | - |
+| IM2 | Interface configuration pin 2 | - |
+| IM3 | Interface configuration pin 3 | - |
+| X- (SCL) | | |
+| Y- (SDA) | | |
+| X+ (IRQ) | | |
+| Y+ (GND) | | |
+| Lite | Backlight PWM | - |
+| RST | Reset | - |
+| D/C | SPI data/command | - |
+| CS | SPI chip select | - |
+| MOSI | SPI MOSI | - |
+| MISO | SPI MISO | - |
+| CLK | SPI clock | - |
+| Vout 3.3V | 3.3V regulator output | - |
+| Vin 3-5V | Power input | - |
+| GND | GND | - |
+| D7 | Data 7 | Display D7 |
+| D6 | Data 6 | Display D6 |
+| D5 | Data 5 | Display D5 |
+| D4 | Data 4 | Display D4 |
+| D3 | Data 3 | Display D3 |
+| D2 | Data 2 | Display D2 |
+| D1 | Data 1 | Display D1 |
+| D0 | Data 0 | Display D0 |
+| Y- | Resistive touch | - |
+| X- | Resistive touch | - |
+| Y+ | Resistive touch | - |
+| X+ | Resistive touch | - |
+| Backlite | Backlight PWM | (GPIO) / NC |
+| RST | Reset | (GPIO) |
+| RD | Read strobe | Display RD |
+| WR | Write strobe | Display WR |
+| C/D | Command/data | Display C/D |
+| CS | Chip select | Display CS |
+| Vin 3-5V | Power input | +3V3 |
+| GND | GND | GND |
