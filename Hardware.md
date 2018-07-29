@@ -6,9 +6,9 @@
 | ------------ | ----------- | ----- |
 | PA00 | - | 32kHz xtal |
 | PA01 | - | 32kHz xtal |
-| PA02 | A0 / DAC0 | JoyX |
+| PA02 | A0 / DAC0 | Backlight alt1 |
 | PA03 | AREF  | +3V3 |
-| PA04 | A4 |  |
+| PA04 | A4 | JoyX |
 | PA05 | A1 / DAC1 | JoyY |
 | PA06 | A5 |  Display D/C |
 | PA07 | - | +3V3 |
@@ -41,8 +41,8 @@
 | PB05 | - | NC |
 | PB06 | - | NC |
 | PB07 | - | NC |
-| PB08 | A2 |  |
-| PB09 | A3 |  |
+| PB08 | A2 | Display RST |
+| PB09 | A3 | Backlight PWM (alt2) |
 | PB10 | - | QSPI_SCK |
 | PB11 | - | QSPI_CS |
 | PB12 | (CAN1_TX) | NC |
@@ -97,7 +97,7 @@ The display is a 2.8" TFT LCD with touchscreen (two variants exists, resistive a
 | Y+ | Resistive touch | - |
 | X+ | Resistive touch | - |
 | Backlite | Backlight PWM | (GPIO) / NC |
-| RST | Reset | (GPIO) |
+| RST | Reset | Display RST |
 | RD | Read strobe | Display RD |
 | WR | Write strobe | Display WR |
 | C/D | Command/data | Display C/D |
