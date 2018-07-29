@@ -16,12 +16,12 @@
 | PA09 | - | QSPI_DATA[1] |
 | PA10 | - | QSPI_DATA[2] |
 | PA11 | - | QSPI_DATA[3] |
-| PA12 | SDA / PCCDEN1 | Display CS |
-| PA13 | SCL / PCCDEN2 | Display RD |
+| PA12 | SDA / PCCDEN1 (20) | Display CS |
+| PA13 | SCL / PCCDEN2 (21) | Display RD |
 | PA14 | D4 / PCCLK | Display WR |
 | PA15 | - | NC |
 | PA16 | D5 / PCCD0 | Display D0 |
-| PA17 | SCK / PCCD1 | Display D1 |
+| PA17 | SCK / PCCD1 (24) | Display D1 |
 | PA18 | D6 / PCCD2 | Display D2 |
 | PA19 | D9 /PCCD3 | Display D3 |
 | PA20 | D10 / PCCD4 | Display D4 |
@@ -51,8 +51,8 @@
 | PB15 | (CAN1_RX) | NC |
 | PB16 | TX / D1 | Button A |
 | PB17 | RX / D0 | Button B |
-| PB22 | MISO | Button X |
-| PB23 | MOSI | Button Y |
+| PB22 | MISO (22) | Button X |
+| PB23 | MOSI (23) | Button Y |
 | PB15 | NC | NC |
 | PB15 | NC | NC |
 
