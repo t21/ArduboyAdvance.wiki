@@ -20,14 +20,14 @@
 | PA13 | SCL / PCCDEN2 |  |
 | PA14 | D4 / PCCLK |  |
 | PA15 | - | NC |
-| PA16 | D5 / PCCD0 |  |
-| PA17 | SCK / PCCD1 |  |
-| PA18 | D6 / PCCD2 |  |
-| PA19 | D9 /PCCD3 |  |
-| PA20 | D10 / PCCD4 |  |
-| PA21 | D11 / PCCD5 |  |
-| PA22 | D12 / PCCD6 / CAN0_TX |  |
-| PA23 | D13 / PCCD7 / CAN0_RX | RED LED |
+| PA16 | D5 / PCCD0 | Display D0 |
+| PA17 | SCK / PCCD1 | Display D1 |
+| PA18 | D6 / PCCD2 | Display D2 |
+| PA19 | D9 /PCCD3 | Display D3 |
+| PA20 | D10 / PCCD4 | Display D4 |
+| PA21 | D11 / PCCD5 | Display D5 |
+| PA22 | D12 / PCCD6 / CAN0_TX | Display D6 |
+| PA23 | D13 / PCCD7 / CAN0_RX | RED LED / Display D7 |
 | PA24 | D- | USB D- |
 | PA25 | D+ | USB D+ |
 | PA27 | - | NC |
